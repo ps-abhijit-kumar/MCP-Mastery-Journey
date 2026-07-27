@@ -41,9 +41,9 @@ By the end of this journey I will be able to:
 | Sprint | Topic | Status |
 |---------|-------|--------|
 | Sprint 00 | Repository Foundation | ✅ |
-| Sprint 01 | Introduction to MCP | ⏳ |
-| Sprint 02 | MCP Architecture | ⏳ |
-| Sprint 03 | Claude Desktop | ⏳ |
+| Sprint 01 | Introduction to MCP | ✅ |
+| Sprint 02 | MCP Architecture | ✅ |
+| Sprint 03 | Claude Desktop | ✅ |
 | Sprint 04 | MCP Configuration | ⏳ |
 | Sprint 05 | Filesystem MCP | ⏳ |
 | Sprint 06 | Weather MCP | ⏳ |
