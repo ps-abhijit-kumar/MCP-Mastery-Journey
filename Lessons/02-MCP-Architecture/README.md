@@ -29,11 +29,11 @@ After completing this sprint, you will be able to:
 
 | Module | Topic | Status |
 |---------|----------------------------|--------|
-| Module 01 | MCP Architecture | ⏳ |
-| Module 02 | Client–Server Communication | ⏳ |
-| Module 03 | JSON-RPC | ⏳ |
-| Module 04 | Transport Layer | ⏳ |
-| Module 05 | Glossary | ⏳ |
+| Module 01 | MCP Architecture | ✅ |
+| Module 02 | Client–Server Communication | ✅ |
+| Module 03 | JSON-RPC | ✅ |
+| Module 04 | Transport Layer | ✅ |
+| Module 05 | Glossary | ✅ |
 
 ---
 

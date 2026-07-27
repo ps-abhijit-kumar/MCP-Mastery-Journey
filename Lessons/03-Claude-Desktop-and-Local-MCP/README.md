@@ -30,10 +30,10 @@ After completing this sprint, I will be able to:
 
 | Module | Topic | Status |
 |---------|-------|--------|
-| 01 | Claude Desktop | ⏳ |
-| 02 | Filesystem Extension | ⏳ |
-| 03 | Permissions & Security | ⏳ |
-| 04 | Verification | ⏳ |
+| 01 | Claude Desktop | ✅ |
+| 02 | Filesystem Extension | ✅ |
+| 03 | Permissions & Security | ✅ |
+| 04 | Verification | ✅ |
 
 ---
 

@@ -23,11 +23,11 @@ After completing this sprint, I will be able to:
 
 | Module | Topic | Status |
 |---------|-------|--------|
-| 01 | What is MCP? | ⏳ |
-| 02 | Why MCP? | ⏳ |
-| 03 | Core Components | ⏳ |
-| 04 | Request Lifecycle | ⏳ |
-| 05 | Exercises | ⏳ |
+| 01 | What is MCP? | ✅ |
+| 02 | Why MCP? | ✅ |
+| 03 | Core Components | ✅ |
+| 04 | Request Lifecycle | ✅ |
+| 05 | Exercises | ✅ |
 
 ---
 
